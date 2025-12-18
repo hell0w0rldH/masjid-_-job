@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Scholar Settings</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0d59f2",
+                        "background-light": "#f5f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased text-gray-900 dark:text-white">
+<div class="relative flex h-full w-full flex-col overflow-x-hidden min-h-screen pb-10">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-50 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-gray-200/50 dark:border-gray-800/50">
+<div class="flex items-center px-4 py-3 justify-between">
+<button class="text-primary hover:bg-primary/10 rounded-full p-2 transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">arrow_back_ios_new</span>
+</button>
+<h2 class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">Settings</h2>
+</div>
+</div>
+<!-- Scrollable Content -->
+<div class="flex-1 px-4 pt-2">
+<!-- Section: Preferences -->
+<div class="mt-4">
+<h3 class="text-gray-500 dark:text-gray-400 text-sm font-semibold uppercase tracking-wider px-4 pb-2">Preferences</h3>
+<!-- Group Container -->
+<div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-700">
+<!-- Language Item -->
+<div class="flex items-center gap-4 px-4 py-3.5 justify-between border-b border-gray-100 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-750 transition-colors cursor-pointer group">
+<div class="flex items-center gap-3">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 dark:bg-primary/20 shrink-0 size-9 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[20px]">language</span>
+</div>
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal flex-1 truncate">Preferred Language</p>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">English</p>
+<span class="material-symbols-outlined text-gray-400 text-[20px]">chevron_right</span>
+</div>
+</div>
+<!-- Location Item -->
+<div class="flex items-center gap-4 px-4 py-3.5 justify-between border-b border-gray-100 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-750 transition-colors cursor-pointer group">
+<div class="flex items-center gap-3">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 dark:bg-primary/20 shrink-0 size-9 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[20px]">location_on</span>
+</div>
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal flex-1 truncate">Location</p>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">New York, USA</p>
+<span class="material-symbols-outlined text-gray-400 text-[20px]">chevron_right</span>
+</div>
+</div>
+<!-- Dark Mode Item -->
+<div class="flex items-center gap-4 px-4 py-3.5 justify-between hover:bg-gray-50 dark:hover:bg-gray-750 transition-colors">
+<div class="flex items-center gap-3">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 dark:bg-primary/20 shrink-0 size-9">
+<span class="material-symbols-outlined text-[20px]">dark_mode</span>
+</div>
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal flex-1 truncate">Dark Mode</p>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-gray-200 dark:bg-gray-600 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary transition-colors">
+<div class="h-full w-[27px] rounded-full bg-white shadow-sm transform transition-transform duration-200 ease-in-out"></div>
+<input class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+</div>
+</div>
+<!-- Section: App Experience -->
+<div class="mt-6">
+<h3 class="text-gray-500 dark:text-gray-400 text-sm font-semibold uppercase tracking-wider px-4 pb-2">App Experience</h3>
+<div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-700">
+<!-- Notifications -->
+<div class="flex items-center gap-4 px-4 py-3.5 justify-between border-b border-gray-100 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-750 transition-colors cursor-pointer group">
+<div class="flex items-center gap-3">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 dark:bg-primary/20 shrink-0 size-9 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+</div>
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal flex-1 truncate">Manage Notifications</p>
+</div>
+<div class="shrink-0">
+<span class="material-symbols-outlined text-gray-400 text-[20px]">chevron_right</span>
+</div>
+</div>
+<!-- Shortcut -->
+<div class="flex items-center gap-4 px-4 py-3.5 justify-between hover:bg-gray-50 dark:hover:bg-gray-750 transition-colors cursor-pointer group">
+<div class="flex items-center gap-3">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 dark:bg-primary/20 shrink-0 size-9 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[20px]">add_to_home_screen</span>
+</div>
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal flex-1 truncate">Add to Home Screen</p>
+</div>
+<div class="shrink-0">
+<span class="material-symbols-outlined text-gray-400 text-[20px]">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Section: Account -->
+<div class="mt-6 mb-8">
+<h3 class="text-gray-500 dark:text-gray-400 text-sm font-semibold uppercase tracking-wider px-4 pb-2">Account</h3>
+<div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-700">
+<!-- Logout -->
+<div class="flex items-center gap-4 px-4 py-3.5 justify-between border-b border-gray-100 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-750 transition-colors cursor-pointer group">
+<div class="flex items-center gap-3">
+<div class="text-red-500 flex items-center justify-center rounded-lg bg-red-50 dark:bg-red-500/10 shrink-0 size-9 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+</div>
+<p class="text-red-600 dark:text-red-400 text-base font-medium leading-normal flex-1 truncate">Log Out</p>
+</div>
+</div>
+<!-- Deactivate -->
+<div class="flex items-center gap-4 px-4 py-3.5 justify-between hover:bg-gray-50 dark:hover:bg-gray-750 transition-colors cursor-pointer group">
+<div class="flex items-center gap-3">
+<div class="text-red-500 flex items-center justify-center rounded-lg bg-red-50 dark:bg-red-500/10 shrink-0 size-9 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[20px]">person_remove</span>
+</div>
+<p class="text-red-600 dark:text-red-400 text-base font-medium leading-normal flex-1 truncate">Deactivate Account</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Version -->
+<div class="flex flex-col items-center justify-center gap-1 pb-6 opacity-60">
+<div class="flex items-center justify-center size-8 rounded-full bg-gray-200 dark:bg-gray-700 mb-2">
+<span class="material-symbols-outlined text-gray-500 text-sm">mosque</span>
+</div>
+<p class="text-xs text-gray-400 font-medium">Scholar Connect v1.0.2</p>
+<p class="text-[10px] text-gray-400">Designed for Sunni Scholars</p>
+</div>
+</div>
+</div>
+</body></html>

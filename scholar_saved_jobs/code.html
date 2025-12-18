@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Scholar Saved Jobs</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0d59f2",
+                        "background-light": "#f5f6f8",
+                        "background-dark": "#101622",
+                        "card-light": "#ffffff",
+                        "card-dark": "#1c2533",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem", 
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-filled {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white antialiased selection:bg-primary/30">
+<div class="relative flex h-full min-h-screen w-full flex-col max-w-md mx-auto bg-background-light dark:bg-background-dark overflow-x-hidden shadow-2xl">
+<!-- Header -->
+<header class="sticky top-0 z-10 flex items-center justify-between bg-card-light dark:bg-card-dark p-4 border-b border-slate-100 dark:border-slate-800">
+<button class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-white">arrow_back</span>
+</button>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Saved Jobs</h2>
+<button class="flex h-10 w-10 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-white">filter_list</span>
+</button>
+</header>
+<!-- Search Bar -->
+<div class="px-4 py-3 bg-card-light dark:bg-card-dark sticky top-[73px] z-10 shadow-sm">
+<div class="relative flex w-full items-center rounded-xl bg-background-light dark:bg-background-dark h-12">
+<div class="flex items-center justify-center pl-4 pr-2">
+<span class="material-symbols-outlined text-slate-400">search</span>
+</div>
+<input class="flex w-full bg-transparent border-none focus:ring-0 text-slate-900 dark:text-white placeholder:text-slate-400 text-base font-normal h-full" placeholder="Search saved jobs..." value=""/>
+</div>
+</div>
+<!-- Scrollable Content -->
+<main class="flex-1 p-4 flex flex-col gap-4">
+<!-- Card 1 -->
+<div class="group relative flex flex-col rounded-xl bg-card-light dark:bg-card-dark p-4 shadow-sm border border-slate-100 dark:border-slate-800 transition-all hover:shadow-md">
+<div class="flex items-start gap-4">
+<!-- Logo / Image -->
+<div class="h-14 w-14 shrink-0 overflow-hidden rounded-lg bg-slate-100 dark:bg-slate-700 bg-cover bg-center border border-slate-200 dark:border-slate-600" data-alt="Abstract geometric logo representing a mosque dome" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB1T5Gio9HK6Eq1d0JU96_I_84wX4RIL35zAnkuChb0ZTwHH9XsGP2ary8ZOQGnxLGwi-kn7XzpUAXRAPjMFBVHngEPAZbkx4PWhM8zCFnicIJw8uTzc33UxBdza2mrnTNF1t2fjDuWybrHoDK15kR0OLS-wJL13rgkrvIfRzv_XWr2sOcJ_uTSkQ31yi3MFln9wfSUmZ6FhiUCPBEezyhOtnmQkwSZtdK7Qi99tJym8lXCfWCeIkT3YxHd_Hm8edpbThIxC2xbG7s');"></div>
+<div class="flex flex-1 flex-col">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-base font-bold text-slate-900 dark:text-white leading-tight">Senior Imam</h3>
+<p class="text-sm font-medium text-slate-500 dark:text-slate-400 mt-1">Masjid Al-Noor</p>
+</div>
+<button class="text-primary hover:scale-110 transition-transform -mt-1 -mr-1 p-2">
+<span class="material-symbols-outlined icon-filled">bookmark</span>
+</button>
+</div>
+<div class="mt-3 flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1 rounded bg-slate-100 dark:bg-slate-800 px-2 py-1 text-xs font-medium text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-[14px]">location_on</span>
+                                Chicago, IL
+                            </span>
+<span class="inline-flex items-center gap-1 rounded bg-slate-100 dark:bg-slate-800 px-2 py-1 text-xs font-medium text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+                                Full-time
+                            </span>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800">
+<button class="flex w-full items-center justify-center rounded-lg bg-primary hover:bg-primary/90 text-white font-bold h-10 text-sm gap-2 transition-colors">
+                        Apply Now
+                        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative flex flex-col rounded-xl bg-card-light dark:bg-card-dark p-4 shadow-sm border border-slate-100 dark:border-slate-800 transition-all hover:shadow-md">
+<div class="flex items-start gap-4">
+<div class="h-14 w-14 shrink-0 overflow-hidden rounded-lg bg-slate-100 dark:bg-slate-700 bg-cover bg-center border border-slate-200 dark:border-slate-600" data-alt="Blue square logo with white arabic calligraphy text" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCJLpkkSWqbDbB_iXTpaKn5OYV9Mz8OoyRHCf75QQnTxhwzdSGp3tcndqBy6Gsf02eXe9VKuw1YemS7WPhbLnNhF_7fKMlTw9kbiewU1Y8PDqywhqsYoanV5lJFDJxvNGg-bhjnPyFkJLZstUNsr5txB1JBRm218LMIm9J37Dk5PZp3GXCxrJ_P9ecmXrvCq0sTNFTTAuLL_EiuKyp863CNhU9fq71FT0O2G1gIM6j2pvtackyPzFmuUaRHPQ0caSQ2Y--QQSqsAtQ');"></div>
+<div class="flex flex-1 flex-col">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-base font-bold text-slate-900 dark:text-white leading-tight">Quran Teacher</h3>
+<p class="text-sm font-medium text-slate-500 dark:text-slate-400 mt-1">Madarsa Islamia</p>
+</div>
+<button class="text-primary hover:scale-110 transition-transform -mt-1 -mr-1 p-2">
+<span class="material-symbols-outlined icon-filled">bookmark</span>
+</button>
+</div>
+<div class="mt-3 flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1 rounded bg-slate-100 dark:bg-slate-800 px-2 py-1 text-xs font-medium text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-[14px]">location_on</span>
+                                Houston, TX
+                            </span>
+<span class="inline-flex items-center gap-1 rounded bg-slate-100 dark:bg-slate-800 px-2 py-1 text-xs font-medium text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+                                Part-time
+                            </span>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800">
+<button class="flex w-full items-center justify-center rounded-lg bg-primary hover:bg-primary/90 text-white font-bold h-10 text-sm gap-2 transition-colors">
+                        Apply Now
+                        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group relative flex flex-col rounded-xl bg-card-light dark:bg-card-dark p-4 shadow-sm border border-slate-100 dark:border-slate-800 transition-all hover:shadow-md">
+<div class="flex items-start gap-4">
+<div class="h-14 w-14 shrink-0 overflow-hidden rounded-lg bg-slate-100 dark:bg-slate-700 bg-cover bg-center border border-slate-200 dark:border-slate-600" data-alt="Green circular logo with stylized minaret icon" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCiYakQ37gxOUDijlsILJbAHOWjBSPBCvfH5mszK6pE8sgGkqlgyPWy_siHnCuf2_LQ5S9sAhQlutNfwO0PUc6-Vs8_JEOy16l9kuTFtMoLgFhCT7NupWEwNRcJc5_NoUsHkU55xZ_bCGM-kgNOWawGpnLZdnX4ArZxKs3-pkbxym7M4wSU2Z6fr0ZFEPBPWtRXyb_ahfV2B7IgYGsERnJiA0El57UZBywqYrmnV25u__pG4j4wp0TJsKa2egEKip4QQFtTDyCs1Bg');"></div>
+<div class="flex flex-1 flex-col">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-base font-bold text-slate-900 dark:text-white leading-tight">Friday Khateeb</h3>
+<p class="text-sm font-medium text-slate-500 dark:text-slate-400 mt-1">Islamic Center of NY</p>
+</div>
+<button class="text-primary hover:scale-110 transition-transform -mt-1 -mr-1 p-2">
+<span class="material-symbols-outlined icon-filled">bookmark</span>
+</button>
+</div>
+<div class="mt-3 flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1 rounded bg-slate-100 dark:bg-slate-800 px-2 py-1 text-xs font-medium text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-[14px]">location_on</span>
+                                New York, NY
+                            </span>
+<span class="inline-flex items-center gap-1 rounded bg-slate-100 dark:bg-slate-800 px-2 py-1 text-xs font-medium text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-[14px]">calendar_today</span>
+                                Weekend
+                            </span>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800">
+<button class="flex w-full items-center justify-center rounded-lg bg-primary hover:bg-primary/90 text-white font-bold h-10 text-sm gap-2 transition-colors">
+                        Apply Now
+                        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Card 4 (Slightly different to show list variety) -->
+<div class="group relative flex flex-col rounded-xl bg-card-light dark:bg-card-dark p-4 shadow-sm border border-slate-100 dark:border-slate-800 transition-all hover:shadow-md">
+<div class="flex items-start gap-4">
+<div class="h-14 w-14 shrink-0 overflow-hidden rounded-lg bg-slate-100 dark:bg-slate-700 bg-cover bg-center border border-slate-200 dark:border-slate-600" data-alt="Orange logo with open book icon" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDDCN_5c7PlVynnE-OxUcPlaf-TNlSMYHJA5BBFx8aQHbQOe0d-IYRx1ea9Vv-pmXM6Oj8-t3iyNDJF_1N6YOhduo1TJJuhC4-AqLubteuKqYSILyUfQbpHxjFAtjYLijnZPeRorw-aCp3d66SSaAhW9fhdhteIzbTFCtlGZMOwleJm5KlTuWdhGELEvgpnaBDZUY7VA3kC3u6jIsS-nYpzslw6aMu10gJ3lZVHNZ3oR2XGlhsjtfdTnfky1m1DMkp7kvsZv2Yne10');"></div>
+<div class="flex flex-1 flex-col">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-base font-bold text-slate-900 dark:text-white leading-tight">Head of Islamic Studies</h3>
+<p class="text-sm font-medium text-slate-500 dark:text-slate-400 mt-1">Al-Huda Academy</p>
+</div>
+<button class="text-primary hover:scale-110 transition-transform -mt-1 -mr-1 p-2">
+<span class="material-symbols-outlined icon-filled">bookmark</span>
+</button>
+</div>
+<div class="mt-3 flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1 rounded bg-slate-100 dark:bg-slate-800 px-2 py-1 text-xs font-medium text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-[14px]">location_on</span>
+                                Dallas, TX
+                            </span>
+<span class="inline-flex items-center gap-1 rounded bg-slate-100 dark:bg-slate-800 px-2 py-1 text-xs font-medium text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+                                Full-time
+                            </span>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800">
+<button class="flex w-full items-center justify-center rounded-lg bg-primary hover:bg-primary/90 text-white font-bold h-10 text-sm gap-2 transition-colors">
+                        Apply Now
+                        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Bottom spacing -->
+<div class="h-20"></div>
+</main>
+<!-- Bottom Navigation (Simulated) -->
+<div class="fixed bottom-0 w-full max-w-md bg-card-light dark:bg-card-dark border-t border-slate-100 dark:border-slate-800 flex justify-around py-3 px-2 z-50">
+<button class="flex flex-col items-center gap-1 w-16 text-slate-400 dark:text-slate-500">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 w-16 text-slate-400 dark:text-slate-500">
+<span class="material-symbols-outlined">work</span>
+<span class="text-[10px] font-medium">Jobs</span>
+</button>
+<button class="flex flex-col items-center gap-1 w-16 text-primary">
+<span class="material-symbols-outlined icon-filled">bookmark</span>
+<span class="text-[10px] font-bold">Saved</span>
+</button>
+<button class="flex flex-col items-center gap-1 w-16 text-slate-400 dark:text-slate-500">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</button>
+</div>
+</div>
+</body></html>
